@@ -1,4 +1,4 @@
-spring:
-  application:
-    name: climalert
-
+rest-clima:
+  base-url: http://api.weatherapi.com/v1/current.json
+  base-key: ce2ecba3d05c40d1b81204459261207
+  base-location: CABA
