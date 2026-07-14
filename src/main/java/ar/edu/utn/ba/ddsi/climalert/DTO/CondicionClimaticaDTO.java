@@ -1,4 +1,4 @@
-package ar.edu.utn.ba.ddsi.climalert.services.DTO;
+package ar.edu.utn.ba.ddsi.climalert.DTO;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;
@@ -10,7 +10,7 @@ import lombok.NoArgsConstructor;
 @JsonIgnoreProperties
 @AllArgsConstructor
 @NoArgsConstructor
-public class CondicionClimaticaActualDTO {
+public class CondicionClimaticaDTO {
 
     @JsonProperty("temp_c")
     private double temperatura;

@@ -2,3 +2,20 @@ rest-clima:
   base-url: http://api.weatherapi.com/v1/current.json
   base-key: ce2ecba3d05c40d1b81204459261207
   base-location: CABA
+
+spring:
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME:tu-mail-de-prueba@gmail.com}
+    password: ${MAIL_PASSWORD:tu-clave-de-aplicacion}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+  app:
+    notificaciones:
+      destinatario: ${ALERT_DESTINATARIO:admin@clima.com, emergencia@clima.com, meteorologia@clima.com}
